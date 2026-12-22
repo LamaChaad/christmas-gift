@@ -1,0 +1,160 @@
+
+/* fonts */
+
+@font-face {
+  font-family: Nintendo-DS-BIOS;
+  src: url("fonts/Nintendo-DS-BIOS.ttf");
+}
+
+.Nintendo-DS-BIOS {
+  font-family: Nintendo-DS-BIOS;
+}
+
+@font-face {
+  font-family: hearts;
+  src: url("fonts/rainyhearts.ttf");
+}
+
+.hearts {
+  font-family: hearts;
+}
+
+@font-face {
+  font-family: pixel;
+  src: url("https://dl.dropbox.com/s/kmhe7d3n18vdz5e/w95fa.woff?dl=0");
+}
+
+.pixel {
+  font-family: pixel;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: aliceblue;
+  background-image: url("assets/images/bg/cutebranch/p_da0158_m_da01580.jpg");
+  background-repeat: repeat;
+  background-size: 5%;
+}
+
+div {
+  background-color: lavenderblush;
+  overflow: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+div::-webkit-scrollbar {
+  display: none;
+}
+
+
+.main {
+  position: relative;
+
+  border: 1px solid;
+  border-radius: 2.5rem;
+  padding: 1rem;
+  margin: 0.5rem;
+
+  height: 35rem;
+  width: 40rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
+.main2 {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+
+  border: 1px solid;
+  border-radius: 2.5rem;
+  padding: 1rem;
+
+  background-color: #ff7878;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  transition: opacity 0.3s;
+}
+
+/* images */
+
+img {
+  display: block;
+  margin: 1rem auto;
+  max-width: 100%;
+  height: auto;
+}
+
+/* mobile */
+
+@media screen and (max-width: 700px) {
+
+  body {
+    min-height: 100svh;
+    height: auto;
+
+    padding: 1rem;
+
+    align-items: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    background-size: 15%;
+  }
+
+  .main {
+    width: 100%;
+    max-width: 40rem;
+
+    height: calc(100svh - 2rem);
+    min-height: 25rem;
+
+    margin: 0;
+    padding: 0.75rem;
+
+    border-radius: 1.5rem;
+  }
+
+  .main2 {
+    padding: 1rem;
+    border-radius: 1.5rem;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .main2 p[style*="200%"] {
+    font-size: clamp(1.2rem, 5vw, 2rem) !important;
+  }
+
+  .main2 p[style*="430%"] {
+    font-size: clamp(2rem, 10vw, 3.5rem) !important;
+  }
+
+  img {
+    max-width: 100%;
+    margin: 0.75rem auto;
+  }
+}
